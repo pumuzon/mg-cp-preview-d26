@@ -7,27 +7,36 @@
   <title>MG · Кабинет компании - Контрольные точки менеджеров (Вариант 2: Вчера | Среднее)</title>
   <style>
     :root {
-      --bg: #0b0d10;
-      --surface: #12151a;
-      --surface-2: #191d24;
-      --surface-3: #222730;
-      --border: #232832;
-      --border-soft: #1b2029;
-      --border-strong: #323946;
-      --group-sep: #2a303c;
-      --pair-sep: #1c212b;
+      --bg: #0b0e0b;
+      --surface: #121612;
+      --surface-2: #192019;
+      --surface-3: #222a22;
+      --border: #252e25;
+      --border-soft: #1b221b;
+      --border-strong: #323f32;
+      --group-sep: #2a352a;
+      --pair-sep: #1c241c;
 
-      --ink: #f3f4f6;
-      --ink-muted: #9ca3af;
-      --ink-faint: #6b7280;
+      --ink: #f3f5f2;
+      --ink-muted: #9da69b;
+      --ink-faint: #6c756b;
 
       --accent: #90ff03;
-      --accent-ink: #f3f4f6;
+      --accent-ink: #f3f5f2;
+      --mg-green: #84cc16;
+      --mg-green-deep: #bef264;
+      --mg-green-soft: rgba(144, 255, 3, 0.14);
+      --mg-green-tint: rgba(144, 255, 3, 0.08);
+      --mg-green-border: rgba(144, 255, 3, 0.32);
+      --mg-green-line: #84cc16;
+      --thead-grp-bg: #161f14;
+      --thead-grp-border: #283a23;
+      --thead-bottom: #38582d;
 
-      --good: #10b981;
-      --good-dim: rgba(16, 185, 129, 0.12);
-      --good-border: rgba(16, 185, 129, 0.30);
-      --good-ink: #34d399;
+      --good: #22c55e;
+      --good-dim: rgba(34, 197, 94, 0.14);
+      --good-border: rgba(74, 222, 128, 0.34);
+      --good-ink: #4ade80;
       --warn: #f59e0b;
       --warn-dim: rgba(245, 158, 11, 0.14);
       --warn-border: rgba(245, 158, 11, 0.34);
@@ -40,48 +49,57 @@
       --wknd-dim: rgba(148, 163, 184, 0.12);
       --wknd-border: rgba(148, 163, 184, 0.28);
 
-      --row-hover: #171b22;
-      --row-open-bg: #151a21;
-      --thead-bg: #151920;
-      --avg-head-bg: #181d26;
-      --avg-col-bg: #14181f;
-      --avg-col-hover: #1a2029;
-      --summary-tot-bg: #191e26;
-      --avg-summary-bg: #1e242e;
-      --seg-active-bg: #242a34;
+      --row-hover: #171d17;
+      --row-open-bg: #151b15;
+      --thead-bg: #141914;
+      --avg-head-bg: #181e18;
+      --avg-col-bg: #141814;
+      --avg-col-hover: #1b221b;
+      --summary-tot-bg: #172015;
+      --avg-summary-bg: #1c2719;
+      --seg-active-bg: #232d22;
       --seg-active-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
-      --edit-pill-bg: #232934;
-      --edit-pill-fg: #f3f4f6;
-      --edit-pill-border: #323946;
+      --edit-pill-bg: rgba(144, 255, 3, 0.14);
+      --edit-pill-fg: #a3f536;
+      --edit-pill-border: rgba(144, 255, 3, 0.32);
 
       --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px -12px rgba(0, 0, 0, 0.65);
       --shadow-pop: 0 18px 44px -10px rgba(0, 0, 0, 0.72), 0 0 0 1px var(--border-strong);
-      --scroll-thumb: #2b313c;
-      --scroll-hover: #3b4250;
+      --scroll-thumb: #2b332b;
+      --scroll-hover: #3b463b;
     }
 
     :root[data-theme="light"] {
-      --bg: #f6f7f9;
+      --bg: #f5f7f4;
       --surface: #ffffff;
-      --surface-2: #f1f3f6;
-      --surface-3: #e5e8ee;
-      --border: #e5e7eb;
-      --border-soft: #f0f2f5;
-      --border-strong: #d1d5db;
-      --group-sep: #e2e6ec;
-      --pair-sep: #f1f3f6;
+      --surface-2: #eff2ee;
+      --surface-3: #e4e9e2;
+      --border: #dfe4de;
+      --border-soft: #eef2ed;
+      --border-strong: #cdd5cc;
+      --group-sep: #dde3dd;
+      --pair-sep: #eef2ee;
 
       --ink: #111827;
-      --ink-muted: #6b7280;
-      --ink-faint: #9ca3af;
+      --ink-muted: #5f6860;
+      --ink-faint: #8c958d;
 
       --accent: #90ff03;
       --accent-ink: #111827;
+      --mg-green: #4e8c00;
+      --mg-green-deep: #254f00;
+      --mg-green-soft: #eef7e1;
+      --mg-green-tint: #f5faf0;
+      --mg-green-border: #c5df9e;
+      --mg-green-line: #84cc16;
+      --thead-grp-bg: #eef6e4;
+      --thead-grp-border: #cde0b3;
+      --thead-bottom: #b7d68d;
 
-      --good: #059669;
-      --good-dim: #ecfdf5;
-      --good-border: #a7f3d0;
-      --good-ink: #047857;
+      --good: #15803d;
+      --good-dim: #e8f7d6;
+      --good-border: #b6dc82;
+      --good-ink: #1f5c00;
       --warn: #b45309;
       --warn-dim: #fffbeb;
       --warn-border: #fde68a;
@@ -94,24 +112,24 @@
       --wknd-dim: #f1f5f9;
       --wknd-border: #cbd5e1;
 
-      --row-hover: #f9fafb;
-      --row-open-bg: #f8fafc;
-      --thead-bg: #fafbfc;
-      --avg-head-bg: #f4f6f9;
-      --avg-col-bg: #f9fafb;
-      --avg-col-hover: #f2f4f7;
-      --summary-tot-bg: #f3f5f8;
-      --avg-summary-bg: #eceff4;
+      --row-hover: #f9fbf8;
+      --row-open-bg: #f6faf2;
+      --thead-bg: #fafcf8;
+      --avg-head-bg: #f6f8f4;
+      --avg-col-bg: #f8faf7;
+      --avg-col-hover: #f0f4ee;
+      --summary-tot-bg: #f3f9eb;
+      --avg-summary-bg: #eaf3de;
       --seg-active-bg: #ffffff;
-      --seg-active-shadow: 0 1px 2px rgba(17, 24, 39, 0.07), 0 0 0 1px rgba(17, 24, 39, 0.05);
-      --edit-pill-bg: #eef1f5;
-      --edit-pill-fg: #111827;
-      --edit-pill-border: #d1d5db;
+      --seg-active-shadow: 0 1px 2px rgba(17, 24, 39, 0.06), 0 0 0 1px rgba(101, 163, 13, 0.14);
+      --edit-pill-bg: #ecf6dd;
+      --edit-pill-fg: #244d00;
+      --edit-pill-border: #c1dd96;
 
       --shadow-card: 0 1px 2px rgba(17, 24, 39, 0.04), 0 4px 14px -6px rgba(17, 24, 39, 0.06);
       --shadow-pop: 0 18px 40px -12px rgba(17, 24, 39, 0.16), 0 0 0 1px var(--border-strong);
-      --scroll-thumb: #d1d5db;
-      --scroll-hover: #9ca3af;
+      --scroll-thumb: #cdd5cc;
+      --scroll-hover: #96a295;
     }
 
     * { box-sizing: border-box; }
@@ -185,7 +203,7 @@
     .mg-logo .m { color: #f4f4f2; }
     .mg-logo .g { color: #90ff03; }
 
-    /* Верхняя шапка строго в 1 строку */
+    /* Верхняя шапка строго в 1 строку с фирменной зелёной полосой MG */
     .top-app-bar {
       position: sticky;
       top: 0;
@@ -193,8 +211,9 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 50px;
+      height: 52px;
       padding: 0 20px;
+      border-top: 2.5px solid var(--mg-green-line);
       border-bottom: 1px solid var(--border);
       background: var(--surface);
       gap: 12px;
@@ -248,21 +267,22 @@
       overflow-x: auto;
     }
     .nav-tab {
-      border: none;
+      border: 1px solid transparent;
       background: transparent;
       color: var(--ink-muted);
-      padding: 6px 9px;
+      padding: 5px 9px;
       border-radius: 7px;
       font-size: 12px;
       font-weight: 500;
       cursor: pointer;
       white-space: nowrap;
-      transition: background 0.12s, color 0.12s;
+      transition: background 0.12s, color 0.12s, border-color 0.12s;
     }
     .nav-tab:hover { background: var(--surface-2); color: var(--ink); }
     .nav-tab.active {
       background: var(--edit-pill-bg);
       color: var(--edit-pill-fg);
+      border-color: var(--edit-pill-border);
       font-weight: 600;
     }
 
@@ -360,7 +380,7 @@
       gap: 2px;
     }
     .seg-tab {
-      border: none;
+      border: 1px solid transparent;
       background: transparent;
       color: var(--ink-muted);
       height: 24px;
@@ -378,7 +398,8 @@
     .seg-tab:hover { color: var(--ink); }
     .seg-tab.active {
       background: var(--seg-active-bg);
-      color: var(--ink);
+      color: var(--mg-green-deep);
+      border-color: var(--mg-green-border);
       font-weight: 600;
       box-shadow: var(--seg-active-shadow);
     }
@@ -409,7 +430,7 @@
     .day-arrow:hover:not(:disabled) { background: var(--surface); color: var(--ink); }
     .day-arrow:disabled { opacity: 0.35; cursor: not-allowed; }
     .day-btn {
-      border: none;
+      border: 1px solid transparent;
       background: transparent;
       color: var(--ink-muted);
       height: 24px;
@@ -427,9 +448,10 @@
     .day-btn:hover { color: var(--ink); }
     .day-btn.wknd-day:not(.active) { color: var(--wknd); }
     .day-btn.active {
-      background: var(--seg-active-bg);
-      color: var(--ink);
-      font-weight: 600;
+      background: var(--edit-pill-bg);
+      color: var(--edit-pill-fg);
+      border-color: var(--mg-green-border);
+      font-weight: 700;
       box-shadow: var(--seg-active-shadow);
     }
 
@@ -553,12 +575,12 @@
     thead tr.group-head th {
       padding: 9px 8px 6px;
       font-size: 12px;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: -0.01em;
-      color: var(--ink);
-      background: var(--thead-bg);
-      border-bottom: 1px solid var(--pair-sep);
-      border-right: 1px solid var(--group-sep);
+      color: var(--mg-green-deep);
+      background: var(--thead-grp-bg);
+      border-bottom: 1px solid var(--thead-grp-border);
+      border-right: 1px solid var(--thead-grp-border);
       white-space: nowrap;
       vertical-align: middle;
     }
@@ -569,8 +591,9 @@
       text-align: left;
       vertical-align: bottom;
       padding: 9px 12px 7px;
-      border-bottom: 1px solid var(--border);
-      border-right: 1px solid var(--group-sep);
+      background: var(--thead-grp-bg);
+      border-bottom: 2px solid var(--thead-bottom);
+      border-right: 1px solid var(--thead-grp-border);
       position: sticky;
       left: 0;
       z-index: 3;
@@ -579,7 +602,8 @@
       text-align: right;
       vertical-align: bottom;
       padding: 9px 12px 7px;
-      border-bottom: 1px solid var(--border);
+      background: var(--thead-grp-bg);
+      border-bottom: 2px solid var(--thead-bottom);
       border-right: none;
     }
     thead tr.sub-head th {
@@ -587,18 +611,19 @@
       font-size: 10.5px;
       font-weight: 500;
       white-space: nowrap;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 2px solid var(--thead-bottom);
     }
     thead tr.sub-head th.sub-today {
       text-align: right;
-      color: var(--ink-muted);
-      background: var(--thead-bg);
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--surface);
       border-right: 1px solid var(--pair-sep);
       padding-right: 8px;
     }
     thead tr.sub-head th.sub-avg {
       text-align: right;
-      color: var(--ink-faint);
+      color: var(--ink-muted);
       background: var(--avg-head-bg);
       border-right: 1px solid var(--group-sep);
       padding-right: 10px;
@@ -635,7 +660,7 @@
     tbody tr.shift-summary-top td {
       padding: 10px 8px;
       background: var(--summary-tot-bg);
-      border-bottom: 1.5px solid var(--border-strong);
+      border-bottom: 1.5px solid var(--mg-green-border);
       vertical-align: top;
     }
     tbody tr.shift-summary-top td.col-mgr {
@@ -644,6 +669,7 @@
       left: 0;
       z-index: 2;
       border-right: 1px solid var(--group-sep);
+      box-shadow: inset 3px 0 0 #65a30d;
     }
     tbody tr.shift-summary-top td.col-today {
       text-align: right;
@@ -679,6 +705,7 @@
       left: 0;
       z-index: 2;
       border-right: 1px solid var(--group-sep);
+      box-shadow: inset 3px 0 0 #65a30d;
     }
     tbody tr.mgr-row td.col-today {
       text-align: right;
@@ -715,10 +742,11 @@
       background: color-mix(in srgb, var(--warn-dim) 60%, var(--surface));
     }
     tbody tr.mgr-row td.leader-cell {
-      background: color-mix(in srgb, var(--good-dim) 72%, var(--surface));
+      background: var(--good-dim);
+      box-shadow: inset 0 -2px 0 var(--good-border);
     }
     tbody tr.mgr-row:hover td.leader-cell {
-      background: var(--good-dim);
+      background: color-mix(in srgb, var(--good-dim) 85%, var(--good-border));
     }
     tbody tr.mgr-row td.leader-cell .metric-val { color: var(--good-ink); }
 
@@ -756,19 +784,34 @@
     .mgr-cell {
       display: flex;
       align-items: flex-start;
-      gap: 7px;
+      gap: 8px;
       width: 100%;
       overflow: hidden;
     }
-    .rank-num {
-      width: 14px;
-      height: 21px;
-      line-height: 21px;
-      text-align: center;
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--ink-faint);
+    .mgr-avatar {
+      width: 24px;
+      height: 22px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       flex-shrink: 0;
+      background: var(--edit-pill-bg);
+      color: var(--mg-green-deep);
+      border: 1px solid var(--mg-green-border);
+    }
+    tbody tr.mgr-row.row-alert .mgr-avatar {
+      background: var(--bad-dim);
+      color: var(--bad);
+      border-color: var(--bad-border);
+    }
+    .mgr-avatar.off {
+      background: var(--surface-2);
+      color: var(--ink-muted);
+      border-color: var(--border);
     }
     .mgr-name {
       font-weight: 600;
@@ -797,7 +840,7 @@
       color: var(--ink-muted);
     }
 
-    .delta-good { color: var(--good-ink); font-weight: 500; }
+    .delta-good { color: var(--good); font-weight: 600; }
     .delta-bad { color: var(--bad); font-weight: 600; }
     .delta-warn { color: var(--warn); font-weight: 500; }
     .delta-mid { color: var(--ink-faint); font-weight: 500; }
@@ -2858,7 +2901,16 @@
         const sortedShift = sortRows(visibleOnShift);
 
         const maxOut = onShiftAll.length >= 2 ? Math.max(...onShiftAll.map((m) => m.perShift.out ?? -1), 0) : 0;
-        const maxTalk = onShiftAll.length >= 2 ? Math.max(...onShiftAll.map((m) => m.perShift.talk ?? -1), 0) : 0;
+        const maxTalk = onShiftAll.length >= 2 ? Math.max(...onShiftAll.map((m) => m.hasTalk ? (m.perShift.talk ?? -1) : -1), 0) : 0;
+        const maxTsk = onShiftAll.length >= 2 ? Math.max(...onShiftAll.map((m) => m.perShift.tsk ?? -1), 0) : 0;
+        const mgrInitials = (name) => {
+          const parts = String(name || "").trim().split(/\s+/).filter(Boolean);
+          if (parts.length >= 2) {
+            return (parts[0][0] + parts[1].replace(/\./g, "")[0]).toUpperCase();
+          }
+          const w = parts[0] || "?";
+          return w.length >= 2 ? (w[0].toUpperCase() + w[1].toLowerCase()) : w.toUpperCase();
+        };
 
         // Сводка смены
         const sCount = onShiftAll.length;
@@ -2899,15 +2951,15 @@
 
         const colgroupHtml = `
           <colgroup>
-            <col style="width:196px;" />
+            <col style="width:204px;" />
             <col style="width:66px;" /><col style="width:54px;" />
             <col style="width:66px;" /><col style="width:54px;" />
-            <col style="width:74px;" /><col style="width:62px;" />
+            <col style="width:72px;" /><col style="width:62px;" />
             <col style="width:66px;" /><col style="width:54px;" />
             <col style="width:66px;" /><col style="width:54px;" />
             <col style="width:62px;" /><col style="width:50px;" />
-            <col style="width:74px;" /><col style="width:62px;" />
-            <col style="width:134px;" />
+            <col style="width:72px;" /><col style="width:62px;" />
+            <col style="width:130px;" />
           </colgroup>
         `;
 
@@ -2964,7 +3016,7 @@
               ${thGroup("inc", "Входящие", "Входящие звонки из amoCRM. " + normHint)}
               ${thGroup("out", "Исходящие", "Исходящие звонки из amoCRM. Мягкий зелёный фон - лидер смены. Просадка при падении на -" + data.threshPct + "% и более от среднего.")}
               ${thGroup("talk", "Разговор", "Суммарное время в разговоре по UIS. Наведите на число среднего, чтобы увидеть среднюю длину 1 звонка, или кликните по строке менеджера.")}
-              ${thGroup("tsk", "Вып. задач", "Выполненные задачи в amoCRM за сутки. Просадка при падении на -" + data.threshPct + "% и более от среднего.")}
+              ${thGroup("tsk", "Вып. задач", "Выполненные задачи в amoCRM за сутки. Зелёный фон - лидер смены по задачам. Просадка при падении на -" + data.threshPct + "% и более от среднего.")}
               ${thGroup("post", "Перенесено", "Уникальные задачи за день, у которых двигали дедлайн (чем меньше, тем лучше). Сигнал при 40+ переносах с ростом в 1.35+ раза или от 120 шт.")}
               ${thGroup("eod", "В конце", "Количество открытых просроченных задач к 22:00 МСК (цель - 0). Сигнал при хвосте 10+ задач.")}
               ${thGroup("inact", "Неактивность", "Неактивность в течение дня по kpipanel (окно 09:00 - 22:00 минус 2 часа допуска). Сигнал от 2ч+ или резкого скачка +45м к среднему.")}
@@ -3086,11 +3138,12 @@
              </td></tr>`
           : sortedShift.map((m, idx) => {
               const isExpanded = state.expandedMgrId === m.id;
-              const isOutLeader = maxOut > 0 && m.perShift.out === maxOut && !m.hasAlert;
-              const isTalkLeader = maxTalk > 0 && m.perShift.talk === maxTalk && !m.hasAlert;
               const p = m.perShift;
               const n = m.norm;
               const fl = m.flags;
+              const isOutLeader = maxOut > 0 && p.out === maxOut && !fl.out;
+              const isTalkLeader = maxTalk > 0 && m.hasTalk && p.talk === maxTalk && !fl.talk;
+              const isTskLeader = maxTsk > 0 && p.tsk === maxTsk && !fl.tsk;
 
               const normTipPrefix = (() => {
                 if (state.weekendMode === "off") return "Личное среднее (" + (n ? n.shifts : 0) + " смен): ";
@@ -3170,7 +3223,7 @@
                 <tr class="mgr-row ${m.hasAlert ? "row-alert" : ""} ${isExpanded ? "expanded" : ""}" data-mgr-id="${m.id}">
                   <td class="col-mgr">
                     <div class="mgr-cell">
-                      <span class="rank-num">${idx + 1}</span>
+                      <span class="mgr-avatar">${mgrInitials(m.name)}</span>
                       <div class="cell-stack left" style="min-width:0;flex:1;">
                         <div class="cell-top">
                           <span class="mgr-name">${m.name}</span>
@@ -3217,7 +3270,7 @@
                       ${isMultiDay && m.hasTalk ? `<div class="cell-bot">Σ ${fmtDurShort(m.totals.talk)}</div>` : ""}
                     </div>
                   </td>
-                  <td class="col-today tnum ${fl.tsk ? "metric-bad" : ""}">
+                  <td class="col-today tnum ${fl.tsk ? "metric-bad" : (isTskLeader ? "leader-cell" : "")}">
                     <div class="cell-stack">
                       <div class="cell-top"><span class="metric-val ${fl.tsk ? "bad" : ""}">${fmtInt(p.tsk)}</span></div>
                       <div class="cell-bot">${deltaSpan(m.tskDelta, fl.tsk, false)}</div>
@@ -3285,7 +3338,7 @@
                 <tr>
                   <td class="col-mgr">
                     <div class="mgr-cell">
-                      <span class="rank-num">-</span>
+                      <span class="mgr-avatar off">${mgrInitials(m.name)}</span>
                       <div class="cell-stack left">
                         <div class="cell-top"><span class="mgr-name" style="font-weight:500;">${m.name}</span>${m.isCustom ? '<span class="tag-chip new-chip" style="margin-left:4px;">новый</span>' : ""}</div>
                         <div class="cell-bot">${offNote}</div>
