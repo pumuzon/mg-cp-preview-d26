@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>MG · Кабинет компании - Контрольные точки менеджеров (Вариант 2: Сегодня | Среднее)</title>
+  <title>MG · Кабинет компании - Контрольные точки менеджеров (Вариант 2: Вчера | Среднее)</title>
   <style>
     :root {
       --bg: #0b0d10;
@@ -1424,7 +1424,7 @@
 <body>
   <div class="proto-bar">
     <div class="proto-left">
-      <span class="proto-tag">Прототип · Вариант 2 (Сегодня | Среднее)</span>
+      <span class="proto-tag">Прототип · Вариант 2 (Вчера | Среднее)</span>
       <span class="proto-desc">Двойные колонки без визуального шума · реальные данные · управление составом для РОПа</span>
     </div>
     <button class="btn compact-top" id="themeBtn" type="button">☾ Тёмная тема</button>
@@ -2936,7 +2936,7 @@
               ? ("В правой подколонке показано личное среднее менеджера за " + data.needShifts + " смен с учётом Сб/Вс (будни Пн-Пт сравниваются с Пн-Пт, выходные Сб-Вс - с Сб-Вс).")
               : ("В правой подколонке показано личное среднее менеджера за " + data.needShifts + " прошлых смен подряд без разделения на выходные."));
 
-        const todaySubLbl = isMultiDay ? "В смену" : "Сегодня";
+        const todaySubLbl = isMultiDay ? "В смену" : (state.from === WINDOW_END ? "Вчера" : "День");
         let avgSubLbl = "Среднее";
         let wkndSubCls = false;
         if (!isMultiDay) {
