@@ -732,23 +732,9 @@
     tbody tr.mgr-row.row-alert td.col-mgr {
       box-shadow: inset 3px 0 0 var(--bad-accent);
     }
-    tbody tr.mgr-row td.metric-bad {
-      background: color-mix(in srgb, var(--bad-dim) 64%, var(--surface));
-    }
-    tbody tr.mgr-row:hover td.metric-bad {
-      background: color-mix(in srgb, var(--bad-dim) 86%, var(--surface));
-    }
-    tbody tr.mgr-row td.metric-warn {
-      background: color-mix(in srgb, var(--warn-dim) 60%, var(--surface));
-    }
-    tbody tr.mgr-row td.leader-cell {
-      background: var(--good-dim);
-      box-shadow: inset 0 -2px 0 var(--good-border);
-    }
-    tbody tr.mgr-row:hover td.leader-cell {
-      background: color-mix(in srgb, var(--good-dim) 85%, var(--good-border));
-    }
-    tbody tr.mgr-row td.leader-cell .metric-val { color: var(--good-ink); }
+    tbody tr.mgr-row td.metric-bad .metric-val { color: var(--bad); font-weight: 700; }
+    tbody tr.mgr-row td.metric-warn .metric-val { color: var(--warn); }
+    tbody tr.mgr-row td.leader-cell .metric-val { color: var(--good-ink); font-weight: 700; }
 
     /* Выровненная сетка ячеек */
     .cell-stack {
@@ -3014,9 +3000,9 @@
             <tr class="group-head">
               ${thSingle("name", "Менеджер", isMultiDay ? "смены · буд/вых" : "состав и просадки", "col-mgr-th", "Действующие менеджеры на смене (входящие + исходящие + выполнено задач > 0). Добавление и архивация - через «Состав».", 'rowspan="2"')}
               ${thGroup("inc", "Входящие", "Входящие звонки из amoCRM. " + normHint)}
-              ${thGroup("out", "Исходящие", "Исходящие звонки из amoCRM. Мягкий зелёный фон - лидер смены. Просадка при падении на -" + data.threshPct + "% и более от среднего.")}
+              ${thGroup("out", "Исходящие", "Исходящие звонки из amoCRM. Зелёная цифра - лидер смены. Просадка при падении на -" + data.threshPct + "% и более от среднего.")}
               ${thGroup("talk", "Разговор", "Суммарное время в разговоре по UIS. Наведите на число среднего, чтобы увидеть среднюю длину 1 звонка, или кликните по строке менеджера.")}
-              ${thGroup("tsk", "Вып. задач", "Выполненные задачи в amoCRM за сутки. Зелёный фон - лидер смены по задачам. Просадка при падении на -" + data.threshPct + "% и более от среднего.")}
+              ${thGroup("tsk", "Вып. задач", "Выполненные задачи в amoCRM за сутки. Зелёная цифра - лидер смены по задачам. Просадка при падении на -" + data.threshPct + "% и более от среднего.")}
               ${thGroup("post", "Перенесено", "Уникальные задачи за день, у которых двигали дедлайн (чем меньше, тем лучше). Сигнал при 40+ переносах с ростом в 1.35+ раза или от 120 шт.")}
               ${thGroup("eod", "В конце", "Количество открытых просроченных задач к 22:00 МСК (цель - 0). Сигнал при хвосте 10+ задач.")}
               ${thGroup("inact", "Неактивность", "Неактивность в течение дня по kpipanel (окно 09:00 - 22:00 минус 2 часа допуска). Сигнал от 2ч+ или резкого скачка +45м к среднему.")}
@@ -3141,9 +3127,9 @@
               const p = m.perShift;
               const n = m.norm;
               const fl = m.flags;
-              const isOutLeader = maxOut > 0 && p.out === maxOut && !fl.out;
-              const isTalkLeader = maxTalk > 0 && m.hasTalk && p.talk === maxTalk && !fl.talk;
-              const isTskLeader = maxTsk > 0 && p.tsk === maxTsk && !fl.tsk;
+              const isOutLeader = maxOut > 0 && p.out === maxOut && !fl.out && (m.outDelta === null || m.outDelta > -10);
+              const isTalkLeader = maxTalk > 0 && m.hasTalk && p.talk === maxTalk && !fl.talk && (m.talkDelta === null || m.talkDelta > -10);
+              const isTskLeader = maxTsk > 0 && p.tsk === maxTsk && !fl.tsk && (m.tskDelta === null || m.tskDelta > -10);
 
               const normTipPrefix = (() => {
                 if (state.weekendMode === "off") return "Личное среднее (" + (n ? n.shifts : 0) + " смен): ";
